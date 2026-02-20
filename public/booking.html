@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Management</title>
+  <link rel="stylesheet" href="booking.css">
+  
+</head>
+<body>
+
+    <header>
+        <h1> DreamCraft Events</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+ 
+    <hr>
+  
+    <div class="back">
+        <div class="back2">
+            <section class="booking">
+                <h2>Book Us for Your Event</h2>
+                <form id="bookingForm" action="/booking" method="POST">
+                    <label for="email">Your Email:</label>
+                    <input class="ip" type="email" id="email" name="email" placeholder="Enter your email" required>
+                    
+                    <!-- Add a div to show error messages -->
+                    <div id="error-message" style="color: red;"> </div>
+                    
+                    <label for="event-type">Event Type:</label>
+                    <select class="ip" id="event-type" name="event-type" required>
+                        <option value="select">Select event</option>
+                        <option value="Wedding Anniversary">Wedding Anniversary</option>
+                        <option value="Birthday">Birthday</option>
+                        <option value="Babyshower">Babyshower</option>
+                        <option value="Get Together">Get Together</option>
+                        <option value="Meet-Up">Meet-Up</option>
+                        <option value="corporate event">Corporate Events</option>
+                        <option value="Other">Other</option>
+                    </select>
+            
+                    <label for="capacity">Number of Attendees:</label>
+                    <select class="ip" id="capacity" name="capacity" required>
+                        <option value="select">-Select-</option>
+                        <option value="less">Below 100</option>
+                        <option value="100-300">100 - 300</option>
+                        <option value="300-500">300 - 500</option>
+                        <option value="500-700">500 - 700</option>
+                        <option value="more">Above 700</option>
+                    </select>
+            
+                    <label for="event-date">Event Date:</label>
+                    <input class="ip" type="date" id="event-date" name="event-date" required>
+            
+                    <label for="event-time">Event Time:</label>
+                    <input class="ip" type="time" id="event-time" name="event-time" required>
+            
+                    <label for="venue">Event Venue:</label>
+                    <textarea class="ip" id="venue" name="venue" rows="2" placeholder="Enter full address of the venue" required></textarea>
+            
+                    <label for="message">Message:</label>
+                    <textarea class="ip" id="message" name="message" rows="3" placeholder="Describe which type of theme you want in short..." required></textarea>
+                    <div class="button_bg">
+                        <button type="submit" class="btn">Submit</button>
+                    </div>
+                </form>
+            </section>
+            
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2024 Event Management. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+

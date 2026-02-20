@@ -1,0 +1,155 @@
+/* Resetting default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-image:linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.6)),url(back.png);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    width: auto;
+    height: 600px;
+     
+   
+    
+  }
+  
+  header {
+    
+    color: #CAF0F8;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  nav ul {
+    list-style: none;
+  }
+  
+  nav ul li {
+    display: inline;
+    margin-right: 20px;
+  }
+  
+  nav ul li a {
+    text-decoration: none;
+    color: #fff;
+  }
+  
+  .hero {
+    text-align: center;
+    padding: 50px 20px;
+  }
+  
+  .events {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+  }
+  
+  .event {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 10px;
+    width: 300px;
+  }
+  
+  h2{
+    margin-top: none;
+    margin-bottom: 20px;
+    color:  #f3d44c;
+    font-size: 35px;
+  }
+  .event img {
+    width: 100%;
+    border-radius: 5px;
+  }
+  
+  .booking {
+    text-align: center;
+    padding: 50px 20px;
+    
+  }
+  
+  .booking form {
+    display: inline-block;
+    text-align: left;
+    width: 300px;
+     }
+  
+  .booking label {
+    display: block;
+   
+    margin-bottom: 10px;
+  }
+  
+  .booking input,
+  .booking select,
+  .booking textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .booking button {
+    padding: 10px 20px;
+    background-color: #FF4500;
+    color:white;
+    font-size: medium;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 50%;
+      
+  }
+  
+  .booking button:hover {
+    background-color: #E63C00;
+  }
+  
+  .footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+  }
+  
+ .ip{
+    border-radius: 20px;
+    
+ } 
+ .back{
+    
+    height: 1000px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover ;
+
+ }
+
+ .back2{
+    color: white;
+    width:500px;
+    height: 825px;
+    border-radius: 20px;
+    background-color: rgb(0, 61, 91) ;
+    
+    
+ }
+ .button_bg{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+ 
